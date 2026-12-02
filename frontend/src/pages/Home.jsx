@@ -13,15 +13,15 @@ export default function Home() {
       <div className="inicio">
         <h1>O que você quer saber?</h1>
         <div className="opcoes">
-          <button className="opcao" onClick={() => alert('Em breve: preço ideal')}>
+          <button className="opcao" onClick={() => navigate('/calculadora')}>
             <span>💰</span>
-            <strong>Preço ideal de venda</strong>
-            <small>Informe seus custos e a margem desejada</small>
+            <strong>Calcular lucro</strong>
+            <small>Informe custo, taxas e preço e veja lucro, margem e markup</small>
           </button>
-          <button className="opcao" onClick={() => alert('Em breve: lucro')}>
+          <button className="opcao" onClick={() => navigate('/produtos')}>
             <span>📈</span>
-            <strong>Lucro sobre a venda</strong>
-            <small>Informe custo e preço e veja margem e markup</small>
+            <strong>Meus produtos</strong>
+            <small>Veja e gerencie os produtos salvos</small>
           </button>
         </div>
         <button className="link" onClick={sair}>Sair</button>
