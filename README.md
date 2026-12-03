@@ -13,7 +13,7 @@ Projeto open source (licença MIT) desenvolvido na UNIFACISA, no curso de Análi
 
 ## Como rodar (desenvolvimento)
 
-> Em construção. Os comandos abaixo serão válidos conforme o código for sendo adicionado.
+> Para usar: suba o back-end e o front-end, abra `http://localhost:5173`, crie uma conta e faça login. A documentação da API fica em `http://127.0.0.1:8000/docs`.
 
 ```text
 # back-end
@@ -32,7 +32,9 @@ Copie `.env.example` para `.env` antes de iniciar.
 
 ## Documentação
 
+- `TestCasePlan.md`: plano e casos de teste
 - `docs/registro-ia.md`: registro de utilização da IA durante o desenvolvimento
+- `docs/evidencias/`: evidências da execução dos testes
 
 ## Licença
 
