@@ -22,7 +22,7 @@ Projeto open source (licença MIT) desenvolvido na UNIFACISA, no curso de Análi
 
 ## Tecnologias
 
-- **Front-end:** React, Vite e Recharts
+- **Front-end:** React e Vite
 - **Back-end:** Python com FastAPI e SQLAlchemy
 - **Banco de dados:** SQLite no desenvolvimento local e PostgreSQL em produção
 - **Autenticação:** JWT com senha em hash
